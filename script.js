@@ -8,8 +8,9 @@ import {
 import {
 	renderContactCards,
 	showToast,
-	showUpdateBanner
-} from 'https://nadsondejesusalmeida.github.io/assets/scripts/index.js';
+	showUpdateBanner,
+	loadPartial
+} from '/assets/scripts/index.js';
 
 let contacts = getFromStorage() || [];
 
@@ -490,6 +491,9 @@ if ('serviceWorker' in navigator) {
 }
 
 renderContactCards(contacts, contactList);
+loadPartial('/partials/global-footer.html', {
+	container: mainContactSection
+});
 
 // Dicas de ferramentas (tooltip)
 (function() {

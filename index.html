@@ -31,11 +31,19 @@
 	<meta name="twitter:image:height" content="405" />
 	
 	<title>Lista de Contatos</title>
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/root.css" type="text/css" media="all" />
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/assets/styles/keyframes.css" type="text/css" media="all" />
-	<link rel="stylesheet" href="https://nadsondejesusalmeida.github.io/style.css" type="text/css" media="all" />
-	<link rel="stylesheet" href="style.css" type="text/css" media="all" />
+
+	<!-- Manifesto -->
 	<link rel="manifest" href="manifest.json" />
+
+	<!-- Estilos -->
+	<link rel="stylesheet" href="/assets/styles/root.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/keyframes.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/style.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-sidebar.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="/assets/styles/components/global-footer.css" type="text/css" media="all" />
+	<link rel="stylesheet" href="style.css" type="text/css" media="all" />
+
+	<!-- Scripts -->
 	<script type="application/ld+json">
 		{
 			"@context": "https://schema.org",
@@ -52,6 +60,9 @@
 			]
 		}
 	</script>
+	<script src="script.js" type="module"></script>
+	<script src="/assets/scripts/theme.js" type="module"></script>
+	<script src="/assets/scripts/ui/global-sidebar.js"></script>
 </head>
 <body>
 	<section id="main-contact-section">
@@ -81,6 +92,7 @@
 			</button>
 			
 			<div class="list-of-buttons">
+				<button type="button" id="global-sidebar-open-button"></button>
 				<button type="button" id="theme-color-button"></button>
 				
 				<button type="button" id="create-contact-button">
@@ -211,8 +223,5 @@
 			</div>
 		</div>
 	</section> <!-- section#contact-editing-section -->
-	
-	<script src="script.js" type="module"></script>
-	<script src="https://nadsondejesusalmeida.github.io/assets/scripts/theme.js"></script>
 </body>
 </html>

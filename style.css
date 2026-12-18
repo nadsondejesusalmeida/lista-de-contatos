@@ -255,7 +255,7 @@ header #controls {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	background-color: #006C00;
+	background-color: #006c00;
 	border-radius: 50%;
 	color: var(--primary-text-color);
 	user-select: none;
@@ -269,13 +269,27 @@ header #controls {
 	z-index: 1001;
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container {
 	position: relative;
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container .tooltip,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container .tooltip {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	.tooltip,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	.tooltip {
 	padding: 15px;
 	font-size: 14px;
 	text-align: center;
@@ -294,24 +308,58 @@ header #controls {
 	transition: opacity 0.3s ease-in-out;
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container .tooltip.back,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container .tooltip.back {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	.tooltip.back,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	.tooltip.back {
 	left: calc(50% + 15px);
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container .tooltip.delete,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container .tooltip.delete {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	.tooltip.delete,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	.tooltip.delete {
 	left: calc(50% - 15px);
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container button.active ~ .tooltip,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container button.active ~ .tooltip {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	button.active
+	~ .tooltip,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	button.active
+	~ .tooltip {
 	visibility: visible;
 	opacity: 1;
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container button,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container button {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	button,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	button {
 	font-size: 1.25rem;
 	width: 45px;
 	height: 45px;
@@ -325,8 +373,16 @@ header #controls {
 	transition: background-color 0.3s ease-out;
 }
 
-#contact-information-section .contact-control-options .list-of-buttons .button-container button:hover,
-#contact-editing-section .contact-control-options .list-of-buttons .button-container button:hover {
+#contact-information-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	button:hover,
+#contact-editing-section
+	.contact-control-options
+	.list-of-buttons
+	.button-container
+	button:hover {
 	background-color: rgba(255, 255, 255, 0.1);
 }
 
@@ -336,7 +392,9 @@ header #controls {
 	right: -100%;
 	background-color: var(--primary-background-color);
 	z-index: 1000;
-	transition: right 0.3s ease-out, var(--color-transition);
+	transition:
+		right 0.3s ease-out,
+		var(--color-transition);
 }
 
 #contact-information-section.open {
@@ -360,7 +418,10 @@ header #controls {
 	align-items: center;
 }
 
-#contact-information-section .control-container .contact-name .information-text {
+#contact-information-section
+	.control-container
+	.contact-name
+	.information-text {
 	width: 90%;
 	text-align: center;
 	white-space: nowrap;
@@ -385,17 +446,25 @@ header #controls {
 	transition: background-color 0.3s ease-in-out;
 }
 
-#contact-information-section .contact-details-container .information-field:hover {
+#contact-information-section
+	.contact-details-container
+	.information-field:hover {
 	background-color: var(--tertiary-background-color);
 }
 
-#contact-information-section .contact-details-container .information-field .information-icon {
+#contact-information-section
+	.contact-details-container
+	.information-field
+	.information-icon {
 	display: flex;
 	justify-content: center;
 	align-items: center;
 }
 
-#contact-information-section .contact-details-container .information-field .information-text {
+#contact-information-section
+	.contact-details-container
+	.information-field
+	.information-text {
 	display: flex;
 	justify-content: flex-start;
 	align-items: center;
@@ -406,7 +475,9 @@ header #controls {
 	top: 0;
 	right: -100%;
 	background-color: var(--primary-background-color);
-	transition: right 0.3s ease-out, var(--color-transition);
+	transition:
+		right 0.3s ease-out,
+		var(--color-transition);
 }
 
 #contact-editing-section.open {
@@ -457,7 +528,7 @@ header #controls {
 }
 
 #contact-editing-section .edit-field .edit-field-text input:focus {
-	border-color: #A46459;
+	border-color: #a46459;
 }
 
 #contact-editing-section .edit-field .edit-field-text label {
@@ -497,8 +568,12 @@ header #controls {
 }
 
 #contact-editing-section .edit-field .edit-field-text input:focus + label,
-#contact-editing-section .edit-field .edit-field-text input:focus ~ .characters-container {
-	color: #A46459;
+#contact-editing-section
+	.edit-field
+	.edit-field-text
+	input:focus
+	~ .characters-container {
+	color: #a46459;
 }
 
 #contact-editing-section .edit-field .edit-field-text .clear-input-button {
@@ -517,26 +592,34 @@ header #controls {
 	border-radius: 50%;
 }
 
-#contact-editing-section .edit-field .edit-field-text input:valid ~ .clear-input-button {
+#contact-editing-section
+	.edit-field
+	.edit-field-text
+	input:valid
+	~ .clear-input-button {
 	display: flex;
 }
 
 #contact-editing-section .edit-field .edit-field-text .error-message {
 	font-size: 10px;
-	color: #FC2F2F;
+	color: #fc2f2f;
 	visibility: hidden;
 	opacity: 0;
 	transition: opacity 0.3s ease-in-out;
 }
 
 #contact-editing-section .edit-field .edit-field-text.error input {
-	border-color: #FC2F2F;
+	border-color: #fc2f2f;
 }
 
 #contact-editing-section .edit-field .edit-field-text.error input:valid ~ label,
 #contact-editing-section .edit-field .edit-field-text.error input:focus ~ label,
-#contact-editing-section .edit-field .edit-field-text.error input:focus ~ .characters-container {
-	color: #FC2F2F;
+#contact-editing-section
+	.edit-field
+	.edit-field-text.error
+	input:focus
+	~ .characters-container {
+	color: #fc2f2f;
 }
 
 #contact-editing-section .edit-field .edit-field-text.error .error-message {
