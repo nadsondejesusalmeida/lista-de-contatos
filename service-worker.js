@@ -1,15 +1,16 @@
-const CACHE_NAME = 'contacts-v1.2.9';
+const CACHE_NAME = 'contacts-v1.2.10';
 const VERSION = CACHE_NAME.split('-')[1];
 const ASSETS = [
+	'/assets/styles/root.css',
+	'/assets/styles/keyframes.css',
+	'/assets/scripts/index.js',
+	'/style.css',
 	'./',
 	'./index.html',
 	'./style.css',
 	'./script.js',
 	'./scripts/api.js',
-	'./scripts/storage.js',
-	'/assets/scripts/ui/index.js',
-	'/assets/styles/root.css',
-	'/assets/styles/keyframes.css'
+	'./scripts/storage.js'
 ];
 
 // Instalação: o nascimento do Service Worker, baixando todos os arquivos necessário para o cache
