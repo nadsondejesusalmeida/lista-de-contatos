@@ -9,7 +9,9 @@ import {
 	renderContactCards,
 	showToast,
 	showUpdateBanner,
-	loadPartial
+	setupTheme,
+	initGlobalSidebar,
+	initGlobalFooter
 } from '/assets/scripts/index.js';
 
 let contacts = getFromStorage() || [];
@@ -166,7 +168,6 @@ contactSearchInput.addEventListener('input', (event) => {
 // Evento de clique no botão de sincronização com os dados atuais
 syncButton.addEventListener('click', async (event) => {
 	const targetButton = event.currentTarget;
-	targetButton.disabled = true;
 	
 	try {
 		const listContacts = await fetchContacts();
@@ -180,6 +181,8 @@ syncButton.addEventListener('click', async (event) => {
 			contacts.push(newContact);
 		});
 		
+		targetButton.disabled = true;
+		
 		renderContactCards(contacts, contactList);
 		saveToStorage(contacts);
 		showToast('Contatos atualizados!', 'success');
@@ -187,7 +190,6 @@ syncButton.addEventListener('click', async (event) => {
 		showToast('Erro ao conectar ao servidor! Verifique sua conexão e tente novamente.', 'error');
 		console.error(error);
 	} finally {
-		targetButton.disabled = false;
 		console.log('Operação de sincronização finalizado!');
 	}
 });
@@ -202,6 +204,7 @@ clearButton.addEventListener('click', () => {
 	const confirmClearButton = confirm('Você tem certeza de que deseja excluir todos os seus contatos?');
 	if (confirmClearButton) {
 		contacts = [];
+		syncButton.disabled = false;
 		cleanFromStorage();
 		renderContactCards(contacts, contactList);
 		showToast('Todos os seus contatos foram excluídos com sucesso!', 'success');
@@ -491,9 +494,11 @@ if ('serviceWorker' in navigator) {
 }
 
 renderContactCards(contacts, contactList);
-loadPartial('/partials/global-footer.html', {
-	container: mainContactSection
-});
+
+setupTheme();
+
+initGlobalSidebar();
+initGlobalFooter(mainContactSection);
 
 // Dicas de ferramentas (tooltip)
 (function() {
